@@ -1,0 +1,14 @@
+{
+  "name": "Lockabulary",
+  "url": "https://apps.apple.com/app/id6827322789",
+  "description": "Your Mac blurs the screen until you answer a few European Portuguese, Spanish or French words, and on iPhone the apps you pick stay locked",
+  "category": "education",
+  "platforms": ["mac", "ios"],
+  "deal": "35% off Lifetime, applied automatically in the App Store",
+  "pricing": "lifetime",
+  "price": { "regular": 19.99, "sale": 12.99, "currency": "USD" },
+  "discount": 35,
+  "startDate": "2026-11-26",
+  "endDate": "2026-12-01",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/dc/8e/b5dc8e10-f5cb-6db5-2cbb-9268b2b4afba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+}
